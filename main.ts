@@ -12,10 +12,11 @@ import { strict as assert } from "node:assert";
 // The call: $43,200. The $42,000 capitulation low held after the $4B
 // liquidation flush, but the bounce to $45,000 faded back to ~$44,600
 // with the quantum FUD unresolved, ETF money still leaving and fear at
-// 9, so sellers retest the low over the next 12 hours without breaking
-// it; the invalidation is stated in the last sentence.
+// 9, so sellers drag price back toward the low over the next 12 hours
+// and stop short of breaking it at $43,200; the invalidation is stated
+// in the last sentence.
 const forecast =
-  "BTC $43,200 at 21:00 WIB, 5 Dec. The $42,000 capitulation low held after a $4B liquidation flush, but the bounce faded to $44,600 with quantum FUD unresolved, $716M ETF outflows and Fear & Greed at 9. Sellers retest the low without breaking it. Wrong if ETF flows turn positive.";
+  "BTC $43,200 at 21:00 WIB, 5 Dec. The $42,000 low held after a $4B liquidation flush, but the bounce faded to $44,600 amid quantum FUD, $716M ETF outflows and Fear & Greed at 9. Sellers drag it back toward $42,000, stopping short at $43,200. Wrong if ETF flows turn positive.";
 
 // Gate: /output/entry.txt must be UTF-8 text of 1 to 280 characters,
 // not only white space. Write the text with no trailing newline so the
